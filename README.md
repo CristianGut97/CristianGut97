@@ -46,9 +46,10 @@ He forjado una alta capacidad analítica y un enfoque estructurado para resolver
 
 | Proyecto | Descripción | Tecnologías Clave |
 | :--- | :--- | :--- |
+| **[Constructora GG](link-al-repo)** 🛠️ | Proyecto final SENA. Gestor logístico integral diseñado para el control, auditoría y optimización de flujos operativos en una constructora. *(En desarrollo)* | `Python`, `SQL`, `Git` |
+| **[Purrfect](link-al-repo)** 🐾 | Simulación de plataforma e-commerce para productos de mascotas con gestión dinámica de carrito de compras. | `JavaScript`, `HTML5`, `CSS3` |
 | **[Task Manager API](link-al-repo)** | API REST robusta para gestión de tareas. Incluye implementación CRUD y conexión con base de datos SQL. | `FastAPI`, `Python`, `SQL` |
 | **[Sistema Gestión de Cotizaciones](link-al-repo)** | Backend estructurado para el registro, almacenamiento y consulta automatizada de cotizaciones. | `Python`, `SQL` |
-| **[App Web Inventarios](link-al-repo)** | Sistema web funcional para el control, auditoría y gestión de inventarios de la Constructora GG. | `JavaScript`, `HTML/CSS`, `SQL` |
 | **[Automatización de Correos](link-al-repo)** | Script desarrollado para automatizar envíos masivos y optimizar procesos operativos repetitivos. | `Python`, `Automatización` |
 | **[Análisis de Datos con Pandas](link-al-repo)** | Procesamiento y análisis de volúmenes de datos estructurados para toma de decisiones. | `Python`, `Pandas` |
 
