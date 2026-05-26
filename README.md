@@ -1,68 +1,60 @@
-<div align="center">
-  <img src="https://github.com/CristianGut97.png" width="150" height="150" style="border-radius: 50%;" alt="Cristian Gutiérrez Profile Picture">
-
-  # Cristian Stiven Gutiérrez Villegas
-  ### Backend Developer Junior | IA Native Developer
-  
-  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-  [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-  [![SQL](https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=postgresql&logoColor=white)]()
-  [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-
-  📍 Cali, Colombia
-</div>
+# [cite_start]Cristian Stiven Gutiérrez Villegas [cite: 2]
+### Backend Developer Junior | [cite_start]IA Native Developer [cite: 9, 10]
+[cite_start]📍 Cali, Colombia [cite: 3]
 
 ---
 
-### 📖 Sobre Mí
+## 📖 Perfil Profesional
+[cite_start]Soy un Desarrollador Backend Junior con enfoque en Python y desarrollo de APIs REST con FastAPI[cite: 13]. [cite_start]Soy Tecnólogo en Análisis y Desarrollo de Software y Tecnólogo en Diseño de Sistemas Mecánicos[cite: 37, 38]. [cite_start]Me especializo en el desarrollo de proyectos backend funcionales implementando operaciones CRUD, automatización de procesos y manejo de bases de datos[cite: 14]. 
 
-Soy un **Desarrollador Backend Junior** y Tecnólogo con un pensamiento lógico y técnico riguroso, consolidado a lo largo de más de 6 años de experiencia liderando proyectos complejos en el sector industrial. Me especializo en el desarrollo de **APIs REST** estructuradas y eficientes utilizando **Python** y **FastAPI**, así como en la gestión y consumo de bases de datos **SQL**.
-
-Como **IA Native Developer**, adopto metodologías modernas integrando herramientas avanzadas como *Cursor* y *Antigravity* para acelerar los ciclos de desarrollo y garantizar un código limpio. Mi enfoque principal está en la **automatización de procesos operativos**, optimización de flujos repetitivos y el análisis de datos estructurados.
-
----
-
-### 🛠️ Stack Tecnológico & Palabras Clave
-
-* **Backend & Desarrollo:** `Python`, `FastAPI`, `JavaScript`, `APIs REST`, `Operaciones CRUD`, `Diseño de Endpoints`.
-* **Bases de Datos & Datos:** `SQL`, `Pandas (Análisis de Datos)`.
-* **Herramientas de IA & Automatización:** `Cursor`, `Antigravity`, `N8N`, `Automatización de Procesos`.
-* **Control de Versiones & Web:** `Git`, `GitHub`, `HTML5`, `CSS3`.
+[cite_start]Cuento con más de 6 años de experiencia en entornos industriales con proyectos de diseño mecánico, donde he desarrollado una alta capacidad analítica y de resolución de problemas complejos[cite: 15]. [cite_start]Me caracterizo por tener un pensamiento lógico y técnico, por el trabajo en equipo, la gestión del tiempo y la adaptabilidad al cambio[cite: 17].
 
 ---
 
-### 🚀 Proyectos Principales
-
-#### ⚙️ [Task Manager API](tu-link-aqui)
-* **Descripción:** API REST robusta para la gestión integral de tareas pendientes. Implementa un sistema completo de persistencia de datos.
-* **Keywords:** `FastAPI`, `Python`, `SQL`, `CRUD`, `REST API`.
-
-#### 📊 [Sistema de Gestión de Cotizaciones](tu-link-aqui)
-* **Descripción:** Backend enfocado en la automatización del registro, almacenamiento y consulta ágil de cotizaciones comerciales para optimizar tiempos de respuesta.
-* **Keywords:** `Python`, `SQL`, `Bases de Datos`, `Backend`.
-
-#### 📦 [App Web Inventarios Constructora GG](tu-link-aqui)
-* **Descripción:** Aplicación web funcional orientada al control estricto y auditoría de inventarios de materiales y herramientas.
-* **Keywords:** `JavaScript`, `SQL`, `HTML`, `CSS`, `Gestión de Inventarios`.
-
-#### ✉️ [Script de Automatización de Correos](tu-link-aqui)
-* **Descripción:** Herramienta de automatización basada en scripts para el envío masivo y programado de notificaciones, reduciendo errores manuales.
-* **Keywords:** `Python`, `Scripting`, `Automatización`, `Optimización`.
+## 🛠️ Habilidades Técnicas
+* [cite_start]**Lenguajes:** Python, JavaScript[cite: 44].
+* [cite_start]**Backend:** FastAPI, APIs REST, diseño de endpoints, CRUD[cite: 45].
+* [cite_start]**Bases de datos:** SQL[cite: 46].
+* [cite_start]**Análisis de datos:** Pandas[cite: 47].
+* [cite_start]**Desarrollo Web:** HTML, CSS[cite: 49].
+* [cite_start]**Herramientas & IA:** Git, GitHub, Antigravity, Cursor, N8N[cite: 48].
+* [cite_start]**Idiomas:** Inglés B2[cite: 42].
 
 ---
 
-### 🌿 Mi Flujo de Trabajo en Git (Git Workflow)
+## 🚀 Proyectos Destacados
 
-Para garantizar la mantenibilidad y el orden de mis repositorios, sigo una estructura limpia de ramas en cada desarrollo técnico:
+* **[Task Manager API](link-al-repo)**
+  [cite_start]API REST desarrollada con Python y FastAPI para gestión de tareas[cite: 19]. [cite_start]Incluye implementación CRUD y conexión con base de datos SQL[cite: 20].
 
-* **`main`**: Código de producción, completamente funcional y testeado.
-* **`dev`**: Rama de integración donde se consolidan las nuevas características antes de pasar a producción.
-* **`feature/...`**: Ramas específicas para el desarrollo de nuevas funcionalidades (ej. `feature/task-endpoints`, `feature/database-connection`).
-* **`fix/...`**: Ramas dedicadas exclusivamente a la resolución de errores detectados.
+* **[Sistema de Gestión de Cotizaciones](link-al-repo)**
+  [cite_start]Backend en Python con base de datos SQL para registro y consulta de cotizaciones[cite: 21].
+
+* **[App Web Inventarios Constructora GG](link-al-repo)**
+  [cite_start]Sistema web para control de inventarios con JavaScript y SQL[cite: 22].
+
+* **[Automatización de Correos](link-al-repo)**
+  [cite_start]Script en Python para automatizar envíos y optimizar procesos repetitivos[cite: 23].
+
+* **[Análisis de Datos con Pandas](link-al-repo)**
+  [cite_start]Procesamiento y análisis de datos usando Python y Pandas[cite: 24].
 
 ---
 
-### 📫 Conectemos
+## 💼 Experiencia Relevante Destacada
 
-* **LinkedIn:** [linkedin.com/in/cristian-gutierrez-376ab6170](https://www.linkedin.com/in/cristian-gutierrez-376ab6170)
-* **Email:** cristiansgutierrezvillegas@gmail.com
+**Compañía General de Aceros** | [cite_start]*Dibujante Metrólogo* (Nov. 2022 - Actualidad) [cite: 26]
+* [cite_start]Aplicación de pensamiento lógico para la resolución de desafíos técnicos en la fabricación de componentes[cite: 28].
+* [cite_start]Responsable del diseño técnico, elaboración de planos y levantamientos de precisión[cite: 27].
+
+**M&M Bobinados Industriales** | [cite_start]*Líder de Diseño / Dibujante Metrólogo* (Feb. 2019 - Nov. 2022) [cite: 29]
+* [cite_start]Creación y estructuración desde cero del área de diseño de la compañía[cite: 33].
+* [cite_start]Lideré el proyecto mecánico para la extracción del rotor del generador de la Central Hidroeléctrica de CHEC en EPM, coordinando diseño, planificación y ejecución[cite: 34].
+* [cite_start]Gestioné recursos y dirigí el equipo, logrando la extracción exitosa con mínima intervención operativa y optimización del proceso[cite: 35].
+
+---
+
+## 📫 Contacto
+* [cite_start]**Correo:** cristiansgutierrezvillegas@gmail.com [cite: 7]
+* [cite_start]**LinkedIn:** [cristian-gutierrez-376ab6170](www.linkedin.com/in/cristian-gutierrez-376ab6170) [cite: 7]
+* [cite_start]**GitHub:** [CristianGut97](https://github.com/CristianGut97) [cite: 8]
